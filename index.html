@@ -108,3 +108,7 @@ else if(examStep===2)a.innerHTML=`<span class="tag">TASK 3</span><h2 style="marg
 else a.innerHTML=`<span class="tag good">EXAM COMPLETED</span><h2 style="margin-top:12px">Тренировка завершена</h2><p class="muted">Оцени себя честно. Ответы не проверяются автоматически — сравни их с подготовленными материалами.</p><div class="card"><b>Task 1</b><p>${esc(examAnswers.q||'—')}</p><b>Task 2</b><p>${(examAnswers.v||[]).map((x,i)=>`${i+1}. ${esc(x[0]||'—')} · ${esc(x[1])}`).join('<br>')}</p><b>Task 3</b><p>${esc(examAnswers.m||'—')}</p></div><textarea class="field" placeholder="Что было сложно? Что повторить?" id="examReflection"></textarea><button class="btn primary" style="margin-top:10px" onclick="state.notes['exam'+Date.now()]=document.getElementById('examReflection').value;save();show('home')">Сохранить заметку и выйти</button><button class="btn" style="margin-top:10px" onclick="startExam()">Ещё один случайный билет</button>`}
 renderQuestions();initVocab();renderMonos();renderTickets();updateProgress();
 </script></body></html>
+
+
+замени тексты и исправь ошибки если они есть в коде
+
